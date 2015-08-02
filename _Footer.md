@@ -1,1 +1,0 @@
-![](http://www.ithiliensgrace.co.za/webimages/Footer.jpg)
